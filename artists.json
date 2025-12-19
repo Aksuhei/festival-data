@@ -1,0 +1,20 @@
+[
+  {
+    "name": "DJ IcyPink",
+    "genre": "House",
+    "image": "https://raw.githubusercontent.com/OMA_KAYTTAJA/OMA_REPO/main/DJ_IcyPink.png",
+    "youtube": "https://youtube.com/@djicypink"
+  },
+  {
+    "name": "Okami",
+    "genre": "Hardstyle",
+    "image": "https://raw.githubusercontent.com/OMA_KAYTTAJA/OMA_REPO/main/Okami.png",
+    "youtube": "https://youtube.com/@djokami"
+  },
+  {
+    "name": "Twin Aura",
+    "genre": "Future Pop EDM",
+    "image": "https://raw.githubusercontent.com/OMA_KAYTTAJA/OMA_REPO/main/TwinAura.jpg",
+    "youtube": "https://youtube.com/@twinaura"
+  }
+]
