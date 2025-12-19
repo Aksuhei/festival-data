@@ -2,19 +2,20 @@
   {
     "name": "DJ IcyPink",
     "genre": "House",
-    "image": "https://raw.githubusercontent.com/OMA_KAYTTAJA/OMA_REPO/main/DJ_IcyPink.png",
+    "image": "https://raw.githubusercontent.com/Aksuhei/festival-data/main/DJ IcyPink.png",
     "youtube": "https://youtube.com/@djicypink"
   },
   {
     "name": "Okami",
     "genre": "Hardstyle",
-    "image": "https://raw.githubusercontent.com/OMA_KAYTTAJA/OMA_REPO/main/Okami.png",
+    "image": "https://raw.githubusercontent.com/Aksuhei/festival-data/main/Okami.png",
     "youtube": "https://youtube.com/@djokami"
   },
   {
     "name": "Twin Aura",
     "genre": "Future Pop EDM",
-    "image": "https://raw.githubusercontent.com/OMA_KAYTTAJA/OMA_REPO/main/TwinAura.jpg",
+    "image": "https://raw.githubusercontent.com/Aksuhei/festival-data/main/Duo.jpg",
     "youtube": "https://youtube.com/@twinaura"
   }
 ]
+
